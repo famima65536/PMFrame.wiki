@@ -47,10 +47,35 @@ PFArrayの形式でサーバーのレベルを取得します
 イベントを登録します
 pluginがnullの場合、listenerクラスをプラグインとします
   
-<pre>PFServer->scheduleDelayedTask(func, tick)</pre>
+<pre>void PFServer->scheduleDelayedTask(func, tick);</pre>
 ディレイドタスクを組みます。funcには関数が入ります
 　　
-<pre>PFServer->scheduleRepeatingTask(func, tick)</pre>
+<pre>void PFServer->scheduleRepeatingTask(func, tick);</pre>
 リピーティングタスクを組みます。funcには関数が入ります
 　　
-...工事中
+### PFLevel.php 関数
+<pre>PFArray players = PFLevel->getPlayers();</pre>
+PFArrayの形式でそのレベルのプレイヤーを取得します
+  
+<pre>void PFLevel->sendMessage(msg);</pre>
+レベル内のプレイヤーにmessageを送ります
+  
+<pre>void PFLevel->sendTip(msg);</pre>
+レベル内のプレイヤーにTipを送ります
+  
+<pre>void PFLevel->sendPopup(msg);</pre>
+レベル内のプレイヤーにPopupを送ります
+  
+### PFArray.php 関数
+<pre>void PFArray->each(func(data){})</pre>
+foreach的な
+dataにはArrayの要素が入ります
+  
+<pre>void PFArray->set(key, val);</pre>
+[key => val].OK?
+  
+<pre>mixed val = PFArray->get(key);</pre>
+[key => val].OK?なかったらNull
+
+
+とりあえず終わり
