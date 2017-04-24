@@ -67,12 +67,12 @@ PFArrayの形式でサーバーのレベルを取得します
 pluginがnullの場合、listenerクラスをプラグインとします
   
 ***
-<pre>void PFServer->scheduleDelayedTask(func, tick);</pre>
-ディレイドタスクを組みます。funcには関数が入ります
+<pre>void PFServer->scheduleDelayedTask(task, tick);</pre>
+ディレイドタスクを組みます。taskには関数またはTaskObjectが入ります
 　　
 ***
-<pre>void PFServer->scheduleRepeatingTask(func, tick);</pre>
-リピーティングタスクを組みます。funcには関数が入ります
+<pre>void PFServer->scheduleRepeatingTask(task, tick);</pre>
+リピーティングタスクを組みます。taskには関数またはTaskObjectが入ります
 　　
 ***
 ### PFLevel.php 関数
